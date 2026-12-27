@@ -17,7 +17,7 @@ public class Main {
         arr.traversal(a2);
         int []numbers2={2,6,7,9,19,10};
         Arrays.sort(numbers2);
-        int result =arr.binarysearsh
+        int result =arr.binarysearch(numbers2,6,0,numbers2.length);
        // arr.reverse_traversal(a2);
        // for (int i=0; i<a2.length;i++)
        // System.out.println(a2[i]);
